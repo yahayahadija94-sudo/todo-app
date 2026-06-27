@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <main class="app">
+        <h1>My To-Do List</h1>
+
+        <!-- The input row: where the user types a new task -->
+        <div class="row">
+            <input id="taskInput" type="text" placeholder="What needs doing?" />
+            <button id="addBtn">Add</button>
+        </div>
+
+        <!-- The list. We leave it EMPTY on purpose.
+         JavaScript will fill it in for us. -->
+        <ul id="taskList"></ul>
+    </main>
+
+    <!-- Load our JavaScript LAST, so the HTML above already
+       exists by the time the script runs. -->
+    <script src="script.js"></script>
+</body>
+
+</html>
